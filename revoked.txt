@@ -1,0 +1,2 @@
+# Locked devices (fingerprints)
+26e33b82cacc34891fe52d96459a6acb
